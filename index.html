@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact form</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="p-8 bg-teal-100 flex justify-center items-center">
+    <form>
+
+        <div class="bg-white p-5 rounded-md">
+                    <h1 class="text-3xl font-bold mb-4">
+        Contact Us
+    </h1>
+
+    <br>
+    <div class="flex">
+
+        <div>
+         <label>
+            First Name <span class="text-green-500">*</span>
+        <input class="border flex justify-center items-center rounded-md h-10 p-1 w-53" type="text" name="first name" required>
+        </label>
+        </div>
+
+       <div>
+         <label>
+                Last Name <span class="text-green-500">*</span>
+        <input class="border flex justify-center items-center ml-5 rounded-md h-10 p-1 w-53" type="text" name="number" required>
+        </label>
+       </div>
+    </div>
+        <br>
+        <br>
+
+         <label>
+            Email Address <span class="text-green-500">*</span>
+        <input class="border w-110 h-10 flex justify-center items-center rounded-md p-1" type="email" name="email" required>
+        </label>
+
+        <br>
+        <br>
+
+        <label>
+            Query type <span class="text-green-500">*</span>
+            <div class="flex">
+
+            <div class="outline p-2 pr-17 rounded-md">
+            <input type="radio" name="Query type" value="General Enquiry">
+        General Enquiry
+        </div>
+
+        <div class="outline ml-5 p-2 pr-17 rounded-md">
+            <input type="radio" name="Query type" value="Support Request">
+        Support Request
+        </div>
+            </div>
+        </label>
+
+        <br>
+        <br>
+
+        <label>
+            Message <span class="text-green-500">*</span>
+            <textarea class="border w-110 flex justify-center items-center rounded-md p-1" type="text" name="address"></textarea>
+        </label>
+
+        <br>
+        <br>
+
+        <input type="checkbox">
+        <label>
+            I consent to being contacted by the team <span class="text-green-500">*</span>
+        </label>
+
+        <br>
+        <br>
+
+        <button class="bg-emerald-700 p-3 w-113 rounded-xl">
+            submit
+        </button>
+        </div>
+
+    </form>
+</body>
+</html>
